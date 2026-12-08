@@ -1,6 +1,6 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
-  <app appid='bndpcmecjlgaomppkkdklopcollellan'>
-    <updatecheck codebase='https://codegenius555-debug.github.io/jobbidder-updates/extension.crx' version='1.0.0' />
+<?xml version="1.0" encoding="UTF-8"?>
+<gupdate xmlns="http://www.google.com/update2/response" protocol="2.0">
+  <app appid="bndpcmecjlgaomppkkdklopcollellan">
+    <updatecheck codebase="https://codegenius555-debug.github.io/jobbidder-updates/jobbidder-1.0.12.crx" version="1.0.12" />
   </app>
 </gupdate>
